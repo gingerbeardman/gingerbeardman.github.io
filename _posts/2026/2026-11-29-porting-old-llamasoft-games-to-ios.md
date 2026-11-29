@@ -65,6 +65,7 @@ At the beginning of November I took some time to bring some old Llamasoft releas
 **Minotaur Project**
 - Free on App Store [https://apps.apple.com/app/id6830829064](https://apps.apple.com/app/id6830829064)
 - 9 of Llamasoft's 32-bit iOS games (2010–2013)
+- That's vintage iOS 3/4 era
 - Stopped working when iOS went 64-bit
 - I'd kept a couple of IPA files and over the years found/recovered the rest
 - Previously only playable on old devices:
