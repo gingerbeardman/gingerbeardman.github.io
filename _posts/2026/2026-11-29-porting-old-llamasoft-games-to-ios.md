@@ -81,7 +81,7 @@ I took the same approach for both:
 
 I'd describe these as somewhere between a port and a remaster, and they were a ton of fun to do!
 
-None of these games were included in either the recent [Llamasoft: The Jeff Minter Story](https://www.digitaleclipse.com/games/llamasoft) (for modern consoles) or [The Llamasoft Collection](https://evercade.co.uk/cartridges/llamasoft-collection/) (for Evercade devices).
+None of these games were included in either the recent [*Llamasoft: The Jeff Minter Story*](https://www.digitaleclipse.com/games/llamasoft) (for modern consoles) or [*The Llamasoft Collection*](https://evercade.co.uk/cartridges/llamasoft-collection/) (for Evercade devices).
 
 ----
 
