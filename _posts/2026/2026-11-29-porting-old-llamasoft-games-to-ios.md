@@ -96,6 +96,8 @@ Given that GR++ was never on iOS, I took the opportunity to add Game Center lead
 
 In a small future update I'll add Endurance mode and 60Hz refresh rate.
 
+This game holds a special place in my heart because it’s the first game I’m credited in that I didn’t create myself.
+
 {% youtube ZywKfIy-ZTA 9/16 50% %}
 
 ----
