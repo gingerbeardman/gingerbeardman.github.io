@@ -117,7 +117,7 @@ At this point I thought it would be cool to do the other eight Minotaur Project 
 - Minotron: 2112 (2011)
 - Super Ox Wars (2012)
 
-Once all nine games were working I thought these games really need to live on beyond my personal phone screen, so I approached Jeff to ask permission to release them for free on my App Store account. He agreed, and quipped that he'd finally have some decent games to play on his modern iPad!
+Once all nine games were working it became clear that these games really need to live on beyond my personal phone screen, so I approached Jeff to ask permission to release them for free on my App Store account. He agreed, and quipped that he'd finally have some decent games to play on his modern iPad!
 
 Six of the games (Caves of Minos, Deflex, Five a Day, Goat Up, Minotaur Rescue, Minotron: 2112) used OpenFeint, which is long dead, so I removed it and replaced it with Game Center. The later three (Goat Up 2, Gridrunner, Super Ox Wars) already used Game Center. The original leaderboards and achievements return for each game (Goat Up 2 has leaderboards only).
 
