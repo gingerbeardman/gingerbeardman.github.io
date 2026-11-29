@@ -74,13 +74,13 @@ At the beginning of November I took some time to bring some old Llamasoft releas
 I took the same approach for both:
   - Ghidra to turn the original binaries (x86 for Windows, ARM for iOS) into P-code, which my own tools translate into C
   - A small runtime to stand in for the system the games expect
-  - Xcode to build the new source as native iPhone, iPad (and iPad-on-Mac) apps
+  - Xcode to build the new source as native apps for iPhone, iPad (and iPad-on-Mac if you have Apple silicon)
   - The game logic is the original game logic, so it plays exactly as it did back in the day
-  - I took the opportunity to refine the games in certain sympathetic and subtle ways
+  - I took the opportunity to refine/modernise the games in certain sympathetic and subtle ways
 
 I'd describe these as somewhere between a port and a remaster, and they were a ton of fun to do!
 
-None of these games were included in either the recent Llamasoft: The Jeff Minter Story (for consoles) or The Llamasoft Collection (for Evercade).
+None of these games were included in either the recent [Llamasoft: The Jeff Minter Story](https://www.digitaleclipse.com/games/llamasoft) (for modern consoles) or [The Llamasoft Collection](https://evercade.co.uk/cartridges/llamasoft-collection/) (for Evercade devices).
 
 ----
 
