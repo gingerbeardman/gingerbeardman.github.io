@@ -83,6 +83,8 @@ I'd describe these as somewhere between a port and a remaster, and they were a t
 
 None of these games were included in either the recent [*Llamasoft: The Jeff Minter Story*](https://www.digitaleclipse.com/games/llamasoft) (for modern consoles) or [*The Llamasoft Collection*](https://evercade.co.uk/cartridges/llamasoft-collection/) (for Evercade devices).
 
+I'm blogging about them at the end of November because it took Apple over 3 weeks to review them!
+
 ----
 
 ## Gridrunner++
