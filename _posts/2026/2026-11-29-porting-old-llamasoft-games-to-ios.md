@@ -11,7 +11,6 @@ tags:
 - pocketpc
 - preservation
 - reverseengineering
-- crt
 nouns:
 - Llamasoft
 - Jeff Minter
