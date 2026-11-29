@@ -128,7 +128,7 @@ One thing I found interesting was to track the progress of the Neon engine acros
 - Super Ox Wars: Game Center, built for armv6 and armv7
 - Gridrunner, Goat Up 2: Game Center, built for armv7 only
 
-Minotron: 2112 in particular received some extra love, so that the black border screen edges now double as virtual joystick areas allowing proper twin stick control. I also added a new option for more precise collisions in Minotron (and for enemies in Goat Up), which means pixel-precise collisions rather than rough circle collisions which makes a real difference for game feel.
+Minotron: 2112 in particular received some extra love, so that the black border screen edges now double as virtual joystick areas allowing proper twin stick control. I also added a new option for more precise collisions in Minotron (and for enemies in Goat Up), which means pixel-precise collisions rather than rough circle collisions which makes a real difference for game feel and fairness.
 
 {% youtube eSqpnqdxa4o %}
 
