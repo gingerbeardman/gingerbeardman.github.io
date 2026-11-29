@@ -56,27 +56,28 @@ comments:
 At the beginning of November I took some time to bring some old Llamasoft releases back to modern iOS. They turned out rather well and are *available now, for free, on the App Store!*
 
 **Gridrunner++**
-  - Free on App Store [https://apps.apple.com/app/id6829940450](https://apps.apple.com/app/id6829940450)
-  - One of Jeff Minter's Pocket PC games (2002)
-  - 240×320 portrait, stylus controlled
-  - Later released on Windows and Mac OS X
-  - Stopped working when Mac OS X went 64-bit
+- Free on App Store [https://apps.apple.com/app/id6829940450](https://apps.apple.com/app/id6829940450)
+- One of Jeff Minter's Pocket PC games (2002)
+- 240×320 portrait, stylus controlled
+- Later released on Windows and Mac OS X
+- Stopped working when Mac OS X went 64-bit
 
 **Minotaur Project**
-  - Free on App Store [https://apps.apple.com/app/id6830829064](https://apps.apple.com/app/id6830829064)
-  - 9 of Llamasoft's 32-bit iOS games (2010–2013)
-  - Stopped working when iOS went 64-bit
-  - I'd kept a couple of IPA files and over the years found/recovered the rest
-  - Previously only playable on old devices:
-    - [Playing old 32-bit iOS games in 2021](/2021/09/13/playing-old-32-bit-ios-games-in-2021/)
-    - [Playing old Llamasoft iPhone & iPad games](/2021/03/08/playing-old-llamasoft-iphone-and-ipad-games/)
+- Free on App Store [https://apps.apple.com/app/id6830829064](https://apps.apple.com/app/id6830829064)
+- 9 of Llamasoft's 32-bit iOS games (2010–2013)
+- Stopped working when iOS went 64-bit
+- I'd kept a couple of IPA files and over the years found/recovered the rest
+- Previously only playable on old devices:
+  - [Playing old 32-bit iOS games in 2021](/2021/09/13/playing-old-32-bit-ios-games-in-2021/)
+  - [Playing old Llamasoft iPhone & iPad games](/2021/03/08/playing-old-llamasoft-iphone-and-ipad-games/)
 
 I took the same approach for both:
-  - Ghidra to turn the original binaries (x86 for Windows, ARM for iOS) into P-code, which my own tools translate into C
-  - A small runtime to stand in for the system the games expect
-  - Xcode to build the new source as native apps for iPhone, iPad (and iPad-on-Mac if you have Apple silicon)
-  - The game logic is the original game logic, so it plays exactly as it did back in the day
-  - I took the opportunity to refine/modernise the games in certain sympathetic and subtle ways
+- Ghidra to turn the original binaries (x86 for Windows, ARM for iOS) into P-code, which my own tools translate into C
+- A small runtime shim to stand in for the system the games expect
+- Xcode to build the new source as native apps for iPhone, iPad (and iPad-on-Mac if you have Apple silicon)
+- The game logic is the original game logic, so it plays exactly as it did back in the day
+- I took the opportunity to refine/modernise the games in certain sympathetic and subtle ways
+- Possible only because the Llamasoft games are built using their own engine, not Unity etc.
 
 I'd describe these as somewhere between a port and a remaster, and they were a ton of fun to do!
 
