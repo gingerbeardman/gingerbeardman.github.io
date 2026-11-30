@@ -18,6 +18,7 @@ nouns:
 - Minotaur Project
 - Gridrunner++
 - Gridrunner
+- GR++
 - Minotron
 - 'Minotron:'
 - '2112'
