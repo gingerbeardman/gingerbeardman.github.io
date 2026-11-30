@@ -74,6 +74,7 @@ At the beginning of November I took some time to bring some old Llamasoft releas
 
 I took the same approach for both:
 - Ghidra to turn the original binaries (x86 for Windows, ARM for iOS) into P-code, which my own tools translate into C
+  - Yes, I'm using [transcompilation](https://blog.gingerbeardman.com/2026/08/31/transcompilation-express/) once again
 - A small runtime shim to stand in for the system the games expect
 - Xcode to build the new source as native apps for iPhone, iPad (and iPad-on-Mac if you have Apple silicon)
 - The game logic is the original game logic, so it plays exactly as it did back in the day
