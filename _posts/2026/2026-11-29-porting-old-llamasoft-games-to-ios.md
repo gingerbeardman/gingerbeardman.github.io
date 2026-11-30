@@ -53,7 +53,7 @@ comments:
 
 ## Overview
 
-At the beginning of November I took some time to bring some old Llamasoft releases back to modern iOS. They turned out rather well and are *available now, for free, on the App Store!*
+At the beginning of November I took a little time to bring some old Llamasoft releases back to modern iOS. They turned out rather well and are *available now, for free, on the App Store!*
 
 **Gridrunner++**
 - Free on App Store [https://apps.apple.com/app/id6829940450](https://apps.apple.com/app/id6829940450)
