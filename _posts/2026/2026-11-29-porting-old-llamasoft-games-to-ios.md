@@ -2,7 +2,7 @@
 layout: post
 title: "Porting old Llamasoft games to iOS"
 date: '2026-11-29T16:00+00:00'
-modified: '2026-11-29T20:30+00:00'
+modified: '2026-11-30T14:20+00:00'
 tags:
 - videogame
 - gamedev
@@ -18,7 +18,6 @@ nouns:
 - Minotaur Project
 - Gridrunner++
 - Gridrunner
-- GR++
 - Minotron
 - 'Minotron:'
 - '2112'
@@ -40,7 +39,7 @@ nouns:
 - Game Center
 - Sheepiezapper
 image: /images/posts/porting-old-llamasoft-games-to-ios.png
-featured: false
+featured: true
 pinned: false
 comments:
   - platform: twitter
@@ -54,7 +53,7 @@ comments:
 
 ## Overview
 
-At the beginning of November I took a little time to bring some old Llamasoft releases back to modern iOS. They turned out rather well and are *available now, for free, on the App Store!*
+At the beginning of November I took some time to bring some old Llamasoft releases back to modern iOS. They turned out rather well and are *available now, for free, on the App Store!*
 
 **Gridrunner++**
 - Free on App Store [https://apps.apple.com/app/id6829940450](https://apps.apple.com/app/id6829940450)
