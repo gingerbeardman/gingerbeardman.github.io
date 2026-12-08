@@ -4,7 +4,7 @@ title: Modern replacements for old Wacom tablet pens
 tags:
 - wacom
 - hardware
-- mod
+- hack
 nouns:
 - Wacom
 - ArtPad II
