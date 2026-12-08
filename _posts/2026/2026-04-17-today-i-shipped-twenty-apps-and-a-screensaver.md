@@ -21,7 +21,7 @@ nouns:
 - App Store Connect
 image: /images/posts/wall-of-apps.png
 featured: true
-pinned: true
+pinned: false
 donate: false
 style: |
   .chip {
