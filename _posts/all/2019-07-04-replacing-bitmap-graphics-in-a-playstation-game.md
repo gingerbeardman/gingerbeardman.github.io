@@ -3,7 +3,7 @@ layout: post
 title: 'Replacing bitmap graphics in a PlayStation game'
 tags:
 - hack
-- mod
+- romhack
 - playstation
 - hanafuda
 - patreon
