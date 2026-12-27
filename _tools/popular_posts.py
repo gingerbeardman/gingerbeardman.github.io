@@ -122,8 +122,10 @@ def load_posts():
         name = re.match(r'(\d{4})-(\d\d)-(\d\d)-(.+)\.md$', path.name)
         if not name or path.parent.name == 'summaries':
             continue
-        url = '/' + '/'.join(name.groups()) + '/'
         front = path.read_text(encoding='utf-8').split('\n---')[0]
+        # Jekyll builds the URL from the front matter date, which can differ from the filename
+        date = re.search(r'^date:\s*[\'"]?(\d{4})-(\d\d)-(\d\d)', front, re.M)
+        url = '/' + '/'.join((date or name).groups()[:3] + (name[4],)) + '/'
         title = re.search(r'^title:\s*(.+)$', front, re.M)
         titles[url] = title[1].strip().strip('"\'') if title else name[4]
         slugs[name[4]].append(url)
