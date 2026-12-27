@@ -23,6 +23,7 @@ group :jekyll_plugins do
   gem 'liquid-c'
   gem 'liquid'
   gem 'base64'
+  gem 'bigdecimal'
   gem 'csv'
   gem 'logger'
 end
