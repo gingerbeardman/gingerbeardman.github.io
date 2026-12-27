@@ -2,11 +2,11 @@
   "actions" : {
     "build" : {
       "enabled" : true,
-      "script" : "bundle exec jekyll build --profile\nnpx --yes pagefind --site _site"
+      "script" : "export PATH=\"/opt/homebrew/bin:$PATH\"\n. /opt/homebrew/opt/chruby/share/chruby/chruby.sh\nchruby \"$(cat .ruby-version)\" || exit 1\nbundle exec jekyll build && npx --yes pagefind --site _site && bundle exec jekyll serve --unpublished --profile --open-url --livereload"
     },
     "run" : {
       "enabled" : true,
-      "script" : "bundle exec jekyll serve --incremental --profile --open-url --livereload"
+      "script" : "export PATH=\"/opt/homebrew/bin:$PATH\"\n. /opt/homebrew/opt/chruby/share/chruby/chruby.sh\nchruby \"$(cat .ruby-version)\" || exit 1\nbundle exec jekyll serve --unpublished --incremental --profile --open-url --livereload"
     }
   },
   "openLogOnRun" : "start"
