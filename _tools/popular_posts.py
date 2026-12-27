@@ -125,10 +125,11 @@ def load_posts():
         front = path.read_text(encoding='utf-8').split('\n---')[0]
         # Jekyll builds the URL from the front matter date, which can differ from the filename
         date = re.search(r'^date:\s*[\'"]?(\d{4})-(\d\d)-(\d\d)', front, re.M)
-        url = '/' + '/'.join((date or name).groups()[:3] + (name[4],)) + '/'
+        slug = re.sub(r'-{2,}', '-', name[4])  # as Jekyll does
+        url = '/' + '/'.join((date or name).groups()[:3] + (slug,)) + '/'
         title = re.search(r'^title:\s*(.+)$', front, re.M)
         titles[url] = title[1].strip().strip('"\'') if title else name[4]
-        slugs[name[4]].append(url)
+        slugs[slug].append(url)
         redirects = re.search(r'^redirect_from:(.*(?:\n\s*-.*)*)', front, re.M)
         for old in POST_PATH.finditer(redirects[1] if redirects else ''):
             aliases['/' + '/'.join(g.strip('\'"], ') for g in old.groups()) + '/'] = url
